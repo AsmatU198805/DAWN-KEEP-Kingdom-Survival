@@ -10,10 +10,10 @@ A free 2D kingdom-building game. You are one knight on a horse. Collect coins, g
 
 | File | For | How |
 |---|---|---|
-| `Dawnkeep-Windows.zip` | Windows 10 and 11 | Unzip it and open `Dawnkeep.exe`. There is nothing to install. |
-| `Dawnkeep.html` | Windows, Mac and Linux | Open it in a browser such as Chrome, Edge or Firefox. |
+| `DAWN-KEEP-Windows.zip` | Windows 10 and 11 | Unzip it and open `DAWN-KEEP.exe`. There is nothing to install. |
+| `DAWN-KEEP.html` | Windows, Mac and Linux | Open it in a browser such as Chrome, Edge or Firefox. |
 
-Windows may show a blue "Windows protected your PC" box, because the program is not signed with a paid certificate. Choose **More info**, then **Run anyway**. If you would rather not, play `Dawnkeep.html` instead. It is the same game.
+Windows may show a blue "Windows protected your PC" box, because the program is not signed with a paid certificate. Choose **More info**, then **Run anyway**. If you would rather not, play `DAWN-KEEP.html` instead. It is the same game.
 
 The Windows program shows the game in its own window using Microsoft Edge, which is part of Windows. Your saved games stay on your computer, in `%LOCALAPPDATA%\Dawnkeep`.
 
@@ -55,7 +55,7 @@ Plain JavaScript and Canvas, with no libraries and no build step. All the art is
 | `desktop/` | The Windows program. Run `desktop/build.ps1` to make the downloads in `dist/`. |
 | `serve.ps1`, `bot.js`, `march-test.js` | A local test server and automatic test players |
 
-Dawnkeep is an original game inspired by side-scrolling kingdom builders. It is not connected to any other game or company, and it uses none of their art, music or code.
+DAWN KEEP is an original game inspired by side-scrolling kingdom builders. It is not connected to any other game or company, and it uses none of their art, music or code.
 
 ## License
 

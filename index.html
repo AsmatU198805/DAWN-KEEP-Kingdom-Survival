@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Dawnkeep</title>
+<title>DAWN KEEP- Kingdom Survival</title>
 <meta name="claude:search" content="A 2D side-scrolling pixel-art strategy game. You ride as a lone knight, collect coins from visiting traders, hire villagers beside your castle, build a fortress, walls and towers, then lead bowmen, soldiers and catapults to break the curse. Similar in genre to Kingdom-style micro strategy and base defence games.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600&family=Alegreya+Sans:wght@500;700&display=swap">
@@ -14,6 +14,7 @@ body{margin:0;background:var(--deep);color:var(--ink);color-scheme:dark;font:500
 canvas{position:fixed;left:0;top:0;image-rendering:pixelated}
 #map{position:static;display:block;width:240px;height:22px;margin-top:6px;border-radius:3px}
 h1{font:600 clamp(64px,13vw,132px)/.9 'Grenze Gotisch',Georgia,serif;margin:0;text-shadow:0 4px 0 #571425,0 10px 40px #0008}
+h1 small{display:block;font-size:.4em;line-height:1.1;color:var(--gold);text-shadow:0 2px 0 #571425,0 4px 16px #000a}
 h2{font:600 52px/1 'Grenze Gotisch',Georgia,serif;margin:0}
 p{margin:0;max-width:56ch}
 button{font:700 17px/1 'Alegreya Sans',Candara,sans-serif;color:var(--ink);background:#1c1830d9;border:2px solid #fff4dc40;border-radius:6px;min-height:44px;padding:0 14px;cursor:pointer}
@@ -55,7 +56,7 @@ button[aria-pressed=true]{background:var(--red);border-color:var(--gold)}
 <div id="goal" hidden></div>
 <div id="pad"><div><button data-k="left" aria-label="Ride left">◀</button><button data-k="right" aria-label="Ride right">▶</button></div><div><button data-k="run">Gallop</button><button data-k="pay">Pay</button></div></div>
 <div class="scr" id="title">
-  <h1>Dawnkeep</h1>
+  <h1>Dawn Keep<small>Kingdom Survival</small></h1>
   <p style="font-size:20px">One knight, one small camp, and a curse at both ends of the land. Build a fortress and break it.</p>
   <div class="row" style="justify-content:center"><button class="go" id="bNew">New kingdom</button><button class="go" id="bCont" hidden>Continue</button><button class="go" id="bL2">Level 2: Frozen Reach</button><button id="bH">How to play</button></div>
 </div>

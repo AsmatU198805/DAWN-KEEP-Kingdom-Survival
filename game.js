@@ -6,7 +6,7 @@ const KEEP = [
   { n: 'Timber hall', hp: 300, cost: 14, work: 10, gives: 'farms and far outposts' },
   { n: 'Timber keep', hp: 450, cost: 30, work: 14, gives: 'soldiers and stronger walls' },
   { n: 'Stone keep', hp: 700, cost: 60, work: 20, gives: 'catapults and fortress walls' },
-  { n: 'Castle', hp: 1100, cost: 120, work: 30, gives: 'the crown of Dawnkeep' }
+  { n: 'Castle', hp: 1100, cost: 120, work: 30, gives: 'the crown of Dawn Keep' }
 ];
 const WALL_KEEP = [0, 1, 3, 4]; // keep stage needed for each wall level
 const POSTS = [1200, 1600, 2000, 2400, 2800]; // outposts through the jungle, up to the rifts
@@ -253,7 +253,7 @@ function updateUnits(dt) {
 }
 function goal() {
   const b = count('builder'), wallUp = G.sites.filter(s => s.k === 'wall' && (s.lv || s.work)).length;
-  if (G.won) return 'The curse is broken. Dawnkeep is yours to enjoy.';
+  if (G.won) return 'The curse is broken. Dawn Keep is yours to enjoy.';
   if (isNight()) return G.en.some(e => !e.guard) || G.queue.length ? 'The curse is attacking. Hold the walls until dawn.' : 'Quiet for now. Dawn is coming.';
   const pile = G.piles.find(p => !p.chest && p.n > 30);
   if (G.keep.lv === 0 && !G.keep.work) return `This small camp is all you have. Stop at the tent and ${HOLD} to grow it.`;
