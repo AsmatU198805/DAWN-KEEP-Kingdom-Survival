@@ -1,16 +1,16 @@
 // Dawnkeep for Windows. The whole game is packed inside this program as one page.
 // It is shown in its own window by Microsoft Edge (part of Windows 10 and 11), or Chrome if Edge is missing.
-// Saved games stay in %LOCALAPPDATA%\Dawnkeep.
+// Saved games stay in %LOCALAPPDATA%\Dawnkeep. Keep that folder and page name, so saves carry over between versions.
 using System;
 using System.Diagnostics;
 using System.IO;
 using System.Reflection;
 using System.Windows.Forms;
 
-[assembly: AssemblyTitle("Dawnkeep")]
-[assembly: AssemblyProduct("Dawnkeep")]
+[assembly: AssemblyTitle("DAWN KEEP- Kingdom Survival")]
+[assembly: AssemblyProduct("DAWN KEEP- Kingdom Survival")]
 [assembly: AssemblyDescription("A 2D kingdom-building game")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
 
 static class Launcher
 {
@@ -52,7 +52,7 @@ static class Launcher
         }
         catch (Exception e)
         {
-            MessageBox.Show("Dawnkeep could not start.\n\n" + e.Message, "Dawnkeep", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show("DAWN KEEP could not start.\n\n" + e.Message, "DAWN KEEP- Kingdom Survival", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
     }
 }

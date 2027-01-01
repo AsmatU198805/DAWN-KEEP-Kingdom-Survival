@@ -1,7 +1,7 @@
 # Builds the downloads into dist\ :
-#   Dawnkeep.html         the whole game in one file, for any computer with a browser
-#   Dawnkeep.exe          the same game as a Windows program
-#   Dawnkeep-Windows.zip  the program, zipped
+#   DAWN-KEEP.html         the whole game in one file, for any computer with a browser
+#   DAWN-KEEP.exe          the same game as a Windows program
+#   DAWN-KEEP-Windows.zip  the program, zipped
 # Needs only Windows: it uses the C# compiler that comes with .NET Framework 4.
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent; $dist = Join-Path $root 'dist'
@@ -17,7 +17,7 @@ foreach ($m in [regex]::Matches($html, '<script src="([\w.-]+\.js)"></script>'))
 }
 $icon = [Convert]::ToBase64String([IO.File]::ReadAllBytes("$PSScriptRoot\icon.png"))
 $html = $html.Replace('</title>', "</title>`n<link rel=`"icon`" href=`"data:image/png;base64,$icon`">")
-[IO.File]::WriteAllText("$dist\Dawnkeep.html", $html, $utf8)
+[IO.File]::WriteAllText("$dist\DAWN-KEEP.html", $html, $utf8)
 
 # icon.png to icon.ico in the usual sizes
 Add-Type -AssemblyName System.Drawing
@@ -39,8 +39,8 @@ foreach ($p in $pngs) { $w.Write([byte[]]$p.Data) }
 $icoFile = Join-Path $env:TEMP 'dawnkeep-icon.ico'; [IO.File]::WriteAllBytes($icoFile, $ico.ToArray())
 
 $csc = "$env:windir\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
-& $csc /nologo /target:winexe /optimize+ "/out:$dist\Dawnkeep.exe" "/win32icon:$icoFile" "/resource:$dist\Dawnkeep.html,Dawnkeep.html" /reference:System.Windows.Forms.dll "$PSScriptRoot\launcher.cs"
+& $csc /nologo /target:winexe /optimize+ "/out:$dist\DAWN-KEEP.exe" "/win32icon:$icoFile" "/resource:$dist\DAWN-KEEP.html,Dawnkeep.html" /reference:System.Windows.Forms.dll "$PSScriptRoot\launcher.cs"
 if ($LASTEXITCODE) { throw 'The program did not compile' }
 Remove-Item $icoFile
-Compress-Archive -Path "$dist\Dawnkeep.exe" -DestinationPath "$dist\Dawnkeep-Windows.zip" -Force
+Compress-Archive -Path "$dist\DAWN-KEEP.exe" -DestinationPath "$dist\DAWN-KEEP-Windows.zip" -Force
 Get-ChildItem $dist | Select-Object Name, @{ n = 'KB'; e = { [math]::Round($_.Length / 1KB) } }
